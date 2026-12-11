@@ -1,0 +1,48 @@
+name: Update RSS feed
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # alle 30 Minuten (GitHub kann das um einige Minuten verzögern)
+  workflow_dispatch:          # manuell startbar
+  push:
+    branches: [main]
+    paths: ["build_feed.py", ".github/workflows/update-feed.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Feed bauen
+        env:
+          FEED_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          CONTACT: https://github.com/${{ github.repository }}
+        run: python build_feed.py
+
+      - name: Nur bei Änderungen committen
+        run: |
+          if [ -n "$(git status --porcelain docs)" ]; then
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs
+            git commit -m "Feed aktualisiert"
+            git push
+          else
+            echo "Keine neuen Beiträge."
+          fi
