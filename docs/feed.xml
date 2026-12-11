@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>München unterwegs – News (inoffiziell)</title>
+    <link>https://muenchenunterwegs.de/news/</link>
+    <description>Inoffizieller RSS-Feed der News-Seite von München unterwegs (Mobilitätsreferat der Landeshauptstadt München). Nicht von der Stadt betrieben.</description>
+    <atom:link href="https://ldoench.github.io/muenchenunterwegs-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>muenchenunterwegs-rss</generator>
+    <image>
+      <url>https://muenchenunterwegs.de/mu/img/logo-standard.svg</url>
+      <title>München unterwegs – News (inoffiziell)</title>
+      <link>https://muenchenunterwegs.de/news/</link>
+    </image>
+    <language>de</language>
+    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <item>
+      <title>Monatskarte S: Sperrzeiten entfallen</title>
+      <link>https://muenchenunterwegs.de/news/monatskarte-s-sperrzeiten-entfallen</link>
+      <description>&lt;p&gt;&lt;img src="https://muenchenunterwegs.de/content/4274/tram-busclhm-da.jpg?resize=w[1200]h[857]e[true]s[false]" alt=""&gt;&lt;/p&gt;&lt;p&gt;Unterwegs mit Bus und Bahn&lt;/p&gt;&lt;p&gt;&lt;a href="https://muenchenunterwegs.de/news/monatskarte-s-sperrzeiten-entfallen"&gt;Weiterlesen auf muenchenunterwegs.de&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://muenchenunterwegs.de/news/monatskarte-s-sperrzeiten-entfallen</guid>
+      <category>Bus &amp; Bahn</category>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>MVG: Fahrplanwechsel zum 13. Dezember</title>
+      <link>https://muenchenunterwegs.de/news/mvg-fahrplanwechsel-ab-sonntag</link>
+      <description>&lt;p&gt;&lt;img src="https://muenchenunterwegs.de/content/4273/busbahnclhmmarienhagenjohnjpg.jpg?resize=w[1200]h[857]e[true]s[false]" alt=""&gt;&lt;/p&gt;&lt;p&gt;Änderungen bei MVV-Tarifen ab 2027&lt;/p&gt;&lt;p&gt;&lt;a href="https://muenchenunterwegs.de/news/mvg-fahrplanwechsel-ab-sonntag"&gt;Weiterlesen auf muenchenunterwegs.de&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://muenchenunterwegs.de/news/mvg-fahrplanwechsel-ab-sonntag</guid>
+      <category>Bus &amp; Bahn</category>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Vortrag: „Elektrisch mobil in München?“</title>
+      <link>https://muenchenunterwegs.de/news/bauzentrum-vortrag-elektrisch-mobil-in-muenchen</link>
+      <description>&lt;p&gt;&lt;img src="https://muenchenunterwegs.de/content/4271/e-lade-schildclhm-mor-mj.jpg?resize=w[900]h[643]e[true]s[false]" alt=""&gt;&lt;/p&gt;&lt;p&gt;Bauzentrum München in Kooperation mit MVHS&lt;/p&gt;&lt;p&gt;&lt;a href="https://muenchenunterwegs.de/news/bauzentrum-vortrag-elektrisch-mobil-in-muenchen"&gt;Weiterlesen auf muenchenunterwegs.de&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://muenchenunterwegs.de/news/bauzentrum-vortrag-elektrisch-mobil-in-muenchen</guid>
+      <category>Auto</category>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>IBA-M-Forum 2026: Impulse für die Metropolregion München</title>
+      <link>https://muenchenunterwegs.de/news/iba-m-forum-2026-impulse-fuer-die-metropolregion-muenchen</link>
+      <description>&lt;p&gt;&lt;img src="https://muenchenunterwegs.de/content/4272/marienplatzclhm-joerg-lutz-slider.jpg?resize=w[900]h[643]e[true]s[false]" alt=""&gt;&lt;/p&gt;&lt;p&gt;Mobilität der Zukunft&lt;/p&gt;&lt;p&gt;&lt;a href="https://muenchenunterwegs.de/news/iba-m-forum-2026-impulse-fuer-die-metropolregion-muenchen"&gt;Weiterlesen auf muenchenunterwegs.de&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://muenchenunterwegs.de/news/iba-m-forum-2026-impulse-fuer-die-metropolregion-muenchen</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Umweltverbundröhre Laim: Innenausbau genehmigt</title>
+      <link>https://muenchenunterwegs.de/news/laim-genehmigung-des-innenausbaus-der-umweltverbundroehre</link>
+      <description>&lt;p&gt;&lt;img src="https://muenchenunterwegs.de/content/4270/laimer-unterfuhrung-piktogrammeclhm-mor.jpg?resize=w[900]h[643]e[true]s[false]" alt=""&gt;&lt;/p&gt;&lt;p&gt;Stärkung des ÖPNV&lt;/p&gt;&lt;p&gt;&lt;a href="https://muenchenunterwegs.de/news/laim-genehmigung-des-innenausbaus-der-umweltverbundroehre"&gt;Weiterlesen auf muenchenunterwegs.de&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://muenchenunterwegs.de/news/laim-genehmigung-des-innenausbaus-der-umweltverbundroehre</guid>
+      <category>Bus &amp; Bahn</category>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Veranstaltung: „Die Donnersberger – Brücke der Zukunft“</title>
+      <link>https://muenchenunterwegs.de/news/donnersbergerbruecke-plantreff-am-dienstag-8-dezember</link>
+      <description>&lt;p&gt;&lt;img src="https://muenchenunterwegs.de/content/4268/auto-smartclhm-da.jpg?resize=w[900]h[643]e[true]s[false]" alt=""&gt;&lt;/p&gt;&lt;p&gt;Nächste IBA-Lounge im PlanTreff&lt;/p&gt;&lt;p&gt;&lt;a href="https://muenchenunterwegs.de/news/donnersbergerbruecke-plantreff-am-dienstag-8-dezember"&gt;Weiterlesen auf muenchenunterwegs.de&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://muenchenunterwegs.de/news/donnersbergerbruecke-plantreff-am-dienstag-8-dezember</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Neues Angebot: Das Parkhausradar</title>
+      <link>https://muenchenunterwegs.de/news/neues-parkhausradar</link>
+      <description>&lt;p&gt;&lt;img src="https://muenchenunterwegs.de/content/4264/p1151623.jpg?resize=w[900]h[643]e[true]s[false]" alt=""&gt;&lt;/p&gt;&lt;p&gt;Freie Parkplätze in der Innenstadt online finden&lt;/p&gt;&lt;p&gt;&lt;a href="https://muenchenunterwegs.de/news/neues-parkhausradar"&gt;Weiterlesen auf muenchenunterwegs.de&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://muenchenunterwegs.de/news/neues-parkhausradar</guid>
+      <category>Auto</category>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Verkehrssicherheit: Vision Zero Award</title>
+      <link>https://muenchenunterwegs.de/news/verkehrssicherheit-vision-zero-award</link>
+      <description>&lt;p&gt;&lt;img src="https://muenchenunterwegs.de/content/4266/vision-zero-award-matthias-muck-mit-teamclhm-mor.jpg?resize=w[900]h[643]e[true]s[false]" alt=""&gt;&lt;/p&gt;&lt;p&gt;Sicher unterwegs&lt;/p&gt;&lt;p&gt;&lt;a href="https://muenchenunterwegs.de/news/verkehrssicherheit-vision-zero-award"&gt;Weiterlesen auf muenchenunterwegs.de&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://muenchenunterwegs.de/news/verkehrssicherheit-vision-zero-award</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
+    </item>
+  </channel>
+</rss>
